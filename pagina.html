@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Conectivismo Digital</title>
+
+<style>
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+color:white;
+overflow-x:hidden;
+}
+
+/* PARTICULAS */
+
+#particles-js{
+position:fixed;
+width:100%;
+height:100%;
+top:0;
+left:0;
+z-index:-1;
+background:#0b0b0b;
+}
+
+/* MENU */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+position:fixed;
+width:100%;
+top:0;
+z-index:1000;
+transition:0.4s;
+background:transparent;
+}
+
+header.scrolled{
+background:rgba(0,0,0,0.9);
+box-shadow:0 3px 10px rgba(0,0,0,0.6);
+}
+
+nav{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-size:18px;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#00e5ff;
+}
+
+/* SECCIONES */
+
+section{
+padding:140px 30px;
+min-height:100vh;
+text-align:center;
+position:relative;
+}
+
+section::before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.55);
+z-index:0;
+}
+
+section *{
+position:relative;
+z-index:1;
+}
+
+.hero{
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+background-image:url("imagenes/fondo.jpg");
+background-size:cover;
+background-position:center;
+}
+
+.hero h1{
+font-size:70px;
+}
+
+.hero p{
+font-size:26px;
+max-width:900px;
+}
+
+/* FONDOS */
+
+#movimiento{background-image:url("imagenes/movimiento.jpg");background-size:cover;background-position:center;}
+#mision{background-image:url("imagenes/mision.jpg");background-size:cover;background-position:center;}
+#vision{background-image:url("imagenes/vision.jpg");background-size:cover;background-position:center;}
+#principios{background-image:url("imagenes/principios.jpg");background-size:cover;background-position:center;}
+#valores{background-image:url("imagenes/valores.jpg");background-size:cover;background-position:center;}
+#frase{background-image:url("imagenes/frase.jpg");background-size:cover;background-position:center;}
+#nosotros{background:black;}
+
+h2{
+font-size:45px;
+color:#00e5ff;
+text-shadow:0 0 10px #00e5ff;
+}
+
+.texto{
+max-width:1000px;
+margin:auto;
+font-size:24px;
+line-height:1.9;
+}
+
+/* GRID */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+margin-top:40px;
+}
+
+.card{
+background:#111;
+padding:30px;
+border-radius:15px;
+transition:0.4s;
+cursor:pointer;
+}
+
+.card h3{
+color:#00e5ff;
+}
+
+.card p{
+opacity:0;
+max-height:0;
+transition:0.4s;
+font-size:20px;
+}
+
+.card:hover p{
+opacity:1;
+max-height:200px;
+}
+
+/* FRASE */
+
+blockquote{
+font-size:36px;
+color:#00e5ff;
+margin-top:30px;
+}
+
+/* NOSOTROS */
+
+.fundadores{
+display:flex;
+justify-content:center;
+gap:60px;
+flex-wrap:wrap;
+margin-top:40px;
+}
+
+.fundador{
+max-width:400px;
+}
+
+.fundador img{
+width:100%;
+border-radius:15px;
+margin-top:20px;
+}
+
+/* ANIMACION */
+
+.reveal{
+opacity:0;
+transform:translateY(40px);
+transition:1s;
+}
+
+.reveal.active{
+opacity:1;
+transform:translateY(0);
+}
+
+footer{
+background:black;
+padding:20px;
+text-align:center;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="particles-js"></div>
+
+<header>
+
+<h2>Conectivismo Digital</h2>
+
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#movimiento">Movimiento</a>
+<a href="#mision">Misión</a>
+<a href="#vision">Visión</a>
+<a href="#principios">Principios</a>
+<a href="#valores">Valores</a>
+<a href="#frase">Frase</a>
+<a href="#nosotros">Nosotros</a>
+</nav>
+
+</header>
+
+<section id="inicio" class="hero">
+
+<h1>Conectar es Evolucionar</h1>
+
+<p class="texto">
+El Conectivismo Digital propone que el conocimiento en la era moderna se construye mediante conexiones entre personas, ideas y tecnologías. 
+En lugar de ver internet únicamente como un espacio de entretenimiento, este movimiento plantea que las redes sociales pueden convertirse 
+en plataformas para compartir conocimiento, generar aprendizaje colectivo y desarrollar nuevas formas de pensamiento.
+</p>
+
+</section>
+
+<section id="movimiento" class="reveal">
+
+<h2>El Movimiento</h2>
+
+<p class="texto">
+El Conectivismo Digital surge como una propuesta que reconoce que el conocimiento del siglo XXI no se encuentra únicamente en los libros o en una sola persona. 
+Hoy en día el conocimiento se construye a través de redes de información, comunidades digitales y la colaboración entre personas de diferentes partes del mundo. 
+Este movimiento promueve la idea de que cada individuo puede aportar algo valioso al conocimiento colectivo mediante la conexión con otros.
+</p>
+
+</section>
+
+<section id="mision" class="reveal">
+
+<h2>Misión</h2>
+
+<p class="texto">
+La misión del Conectivismo Digital es promover el uso responsable, creativo y educativo de las redes sociales. 
+Este movimiento busca inspirar a las personas a utilizar internet como una herramienta para aprender, compartir conocimiento y colaborar con otras comunidades digitales. 
+La tecnología puede convertirse en una poderosa herramienta para el desarrollo intelectual cuando se utiliza de manera consciente y constructiva.
+</p>
+
+</section>
+
+<section id="vision" class="reveal">
+
+<h2>Visión</h2>
+
+<p class="texto">
+La visión del Conectivismo Digital es construir una sociedad en la que la tecnología y las redes digitales permitan que millones de personas aprendan juntas. 
+En el futuro, las comunidades digitales pueden convertirse en espacios donde el conocimiento se expanda constantemente gracias a la colaboración entre personas 
+de diferentes culturas, profesiones y perspectivas.
+</p>
+
+</section>
+
+<section id="principios" class="reveal">
+
+<h2>Principios</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Creatividad Digital</h3>
+<p>Las redes permiten crear contenido innovador y compartir ideas con el mundo.</p>
+</div>
+
+<div class="card">
+<h3>Conocimiento Compartido</h3>
+<p>El conocimiento crece cuando se comparte entre las personas.</p>
+</div>
+
+<div class="card">
+<h3>Inteligencia Colectiva</h3>
+<p>Las ideas conectadas generan soluciones más completas.</p>
+</div>
+
+<div class="card">
+<h3>Aprendizaje Continuo</h3>
+<p>Internet permite aprender constantemente.</p>
+</div>
+
+<div class="card">
+<h3>Conexión Global</h3>
+<p>Las redes conectan culturas y conocimientos.</p>
+</div>
+
+<div class="card">
+<h3>Responsabilidad Digital</h3>
+<p>Cada acción en internet tiene impacto.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="valores" class="reveal">
+
+<h2>Valores</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Colaboración</h3>
+<p>Trabajar juntos permite desarrollar mejores ideas.</p>
+</div>
+
+<div class="card">
+<h3>Respeto Digital</h3>
+<p>Las interacciones en línea deben ser respetuosas.</p>
+</div>
+
+<div class="card">
+<h3>Responsabilidad Informativa</h3>
+<p>Compartir información verificada es fundamental.</p>
+</div>
+
+<div class="card">
+<h3>Creatividad</h3>
+<p>Internet permite nuevas formas de expresión.</p>
+</div>
+
+<div class="card">
+<h3>Curiosidad</h3>
+<p>La curiosidad impulsa el aprendizaje.</p>
+</div>
+
+<div class="card">
+<h3>Empatía Digital</h3>
+<p>Detrás de cada perfil hay una persona real.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="frase" class="reveal">
+
+<h2>Frase del Movimiento</h2>
+
+<blockquote>
+"Conectar mentes para construir conocimiento."
+</blockquote>
+
+<p class="texto">
+Esta frase representa la esencia del Conectivismo Digital. El conocimiento se fortalece cuando las ideas se conectan entre diferentes personas y perspectivas.
+</p>
+
+</section>
+
+<section id="nosotros" class="reveal">
+
+<h2>Nosotros</h2>
+
+<div class="fundadores">
+
+<div class="fundador">
+
+<img src="imagenes/fundadores.jpeg">
+
+<h3>Fundadores del Movimiento Conectivismo Digital</h3>
+
+<p class="texto">
+Ángel Tejeda y Gabriel Morales son los creadores del movimiento Conectivismo Digital.
+</p>
+
+</div>
+
+<div class="fundador">
+
+<img src="imagenes/fundadores1.jpeg">
+
+<h3>Una alianza que busca transformar el aprendizaje digital</h3>
+
+<p class="texto">
+Su colaboración busca demostrar que la tecnología puede utilizarse para algo más que entretenimiento.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© Conectivismo Digital</p>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+
+<script>
+
+particlesJS("particles-js",{
+particles:{
+number:{value:80},
+color:{value:"#00e5ff"},
+shape:{type:"circle"},
+opacity:{value:0.5},
+size:{value:3},
+line_linked:{enable:true,distance:150,color:"#00e5ff",opacity:0.4,width:1},
+move:{enable:true,speed:2}
+}
+});
+
+window.addEventListener("scroll",function(){
+
+let header=document.querySelector("header");
+
+if(window.scrollY>50){
+header.classList.add("scrolled");
+}else{
+header.classList.remove("scrolled");
+}
+
+});
+
+function reveal(){
+
+let elements=document.querySelectorAll(".reveal");
+
+elements.forEach(el=>{
+
+let windowHeight=window.innerHeight;
+let elementTop=el.getBoundingClientRect().top;
+let visible=120;
+
+if(elementTop<windowHeight-visible){
+el.classList.add("active");
+}
+
+});
+
+}
+
+window.addEventListener("scroll",reveal);
+
+</script>
+
+</body>
+</html>
